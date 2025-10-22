@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aristóteles</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Desarrollado por el grupo 2</h1>
+    <button id="creditsBtn" aria-controls="creditsSection" aria-expanded="false">Créditos</button>
+  </header>
+
+  <main id="mainContent">
+    <div class="hero">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0UaEQ78FZA9w8JjwboBT54o4KmkUFfxKs4Q&s"
+           alt="Retrato clásico de Aristóteles"
+           class="hero-image" />
+      <div class="hero-info">
+        <h2>Aristóteles 📚</h2>
+        <p>Filósofo griego (384–322 a.C.), fundador de la lógica formal y figura clave en metafísica, ética, política y ciencias naturales. 🏛️</p>
+      </div>
+    </div>
+
+    <div class="accordion" id="accordion">
+      <article class="accordion-item">
+        <button class="accordion-header">Infancia y Juventud <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <p>Aristóteles nació en 384 a.C. en Estagira, en la región de Macedonia. Su padre, Nicómaco, era médico de la corte, lo que introdujo a Aristóteles desde joven en el estudio de la biología y las ciencias naturales. A los diecisiete años se trasladó a Atenas para estudiar en la Academia de Platón, donde permaneció alrededor de veinte años. 👶🎓</p>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-header">Educación y Formación <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <p>En la Academia de Platón, Aristóteles recibió formación en filosofía, matemática y ciencias naturales. Aunque inicialmente influenciado por Platón, desarrolló ideas propias y críticas hacia la teoría de las Formas platónicas. Tras la muerte de Platón, Aristóteles dejó Atenas y más tarde fundó su propia escuela, el Liceo, en Atenas. 🎓</p>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-header">Carrera y Trabajo Académico <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <p>Aristóteles fue tutor de Alejandro Magno durante un período de su vida, y más tarde regresó a Atenas para establecer el Liceo (≈335 a.C.). En el Liceo produjo una enorme obra sobre lógica, metafísica, ética, política, retórica, poética y ciencias naturales. Su método combinó observación empírica con razonamiento sistemático. 💼</p>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-header">Obras Principales <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <ul>
+            <li>Organon (colección sobre lógica)</li>
+            <li>Ética a Nicómaco</li>
+            <li>Política</li>
+            <li>Metafísica</li>
+            <li>De Anima (Sobre el alma)</li>
+            <li>Historia de los Animales (trabajos de biología)</li>
+            <li>Poética</li>
+          </ul>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-header">Contribuciones Filosóficas <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <p>Aristóteles sistematizó la lógica formal (silogística) y desarrolló nociones clave como acto y potencia, las cuatro causas (material, formal, eficiente y final) y una ética basada en la virtud y el término medio. Sus escritos influyeron profundamente en la filosofía occidental, la ciencia medieval y el pensamiento renacentista. 🔍</p>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <button class="accordion-header">Vida Personal y Muerte <span class="icon">+</span></button>
+        <div class="accordion-content">
+          <p>Tras la muerte de Alejandro y el clima político en Atenas, Aristóteles se retiró a Calcis en Eubea y murió en 322 a.C. Su legado intelectual perduró a través de la transmisión de sus obras y la influencia en la escolástica medieval. 👤</p>
+          <button class="close-btn">Cerrar</button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <section id="creditsSection" class="hidden" aria-hidden="true">
+    <div class="credits-content">
+      <img src="" alt="" id="creditsImage" style="display:none" />
+      <div id="creditsList" class="credits-list">
+        <!-- La lista de créditos se renderiza dinámicamente -->
+      </div>
+    </div>
+    <button id="backBtn">Volver</button>
+  </section>
+
+  <button id="backToTop" aria-label="Volver arriba">↑ Volver arriba</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
